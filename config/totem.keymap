@@ -203,8 +203,8 @@
         Button {
             display-name = "Button";
             bindings = <
-             &bt BT_CLR         &trans  &trans  &trans  &bt BT_SEL 0    &trans  &trans  &trans  &trans  &bootloader
-             &trans             &trans  &trans  &trans  &bt BT_SEL 1    &trans  &to 10  &trans  &trans  &trans
+             &bt BT_CLR         &trans  &trans  &bt BT_SEL 3  &bt BT_SEL 0    &trans  &trans  &trans  &trans  &bootloader
+             &trans             &trans  &trans  &bt BT_SEL 4  &bt BT_SEL 1    &trans  &to 10  &trans  &trans  &trans
 &bootloader  &ext_power EP_TOG  &trans  &trans  &trans  &bt BT_SEL 2    &trans  &to 0   &to 7   &to 8   &trans       &trans
                                         &trans  &trans  &trans          &trans  &trans  &trans
             >;
